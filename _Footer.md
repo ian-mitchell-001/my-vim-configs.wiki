@@ -1,1 +1,3 @@
-![guy fieri is here for you :)](https://68.media.tumblr.com/cc9a1c1a5ebdc2834a04e50dd3363c9c/tumblr_n95ffxNruJ1rgcqrbo1_500.png)
+![guy fieri is here for you :)](https://68.media.tumblr.com/avatar_08e5bca66e04_128.png)
+
+![i don't even listen to much Tyler, the Creator, tbh](https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/dc/dcc9463a672ed295c93d0e5e511c9d52e29dc1fe_medium.jpg)
